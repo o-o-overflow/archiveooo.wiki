@@ -24,6 +24,8 @@ We're glad you think so... congrats! 🥇
 
 Could this have to do with the fact that this is an _archive_ of past challenges, many of which have public write-ups, source code, and flags? If so... that's not a bug -- the site is here to practice, people cheating by copy-pasting flags are only deluding themselves :)
 
+On a more serious note, we do recognize that top teams probably don't need hints or to see the same challenges again: this effort is more dedicated to long-term archival and accessibility to non-top players. We still hope you will find it useful for occasional practice, and if you have suggestions we would be glad to hear them.
+
 ### Where can I report issues or suggest hints, achievements, features, etc.?
 
 We hope you'll enjoy our archiving effort, and if you run into issues or have suggestions do contact us, either by [opening an issue here](https://github.com/o-o-overflow/archiveooo/issues) or via email.
