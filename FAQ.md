@@ -70,7 +70,7 @@ Do feel free to open issues if you find bugs or have improvement ideas though.
 
 ### What is the Order of the Overflow, and who do they think they are anyway?
 
-Great question -- we have a full [philosophy page](https://oooverflow.io/philosophy.html] on this topic :)
+Great question -- we have a full [philosophy page](https://oooverflow.io/philosophy.html) on this topic :)
 
 ### These were the finals of the CTF world, and there was no money to win?!?
 
