@@ -38,6 +38,20 @@ Just keep in mind that preparing and running the competition is hard, and has pr
 
 We're open to adding a gray "suggested by" link next to contributions. No legal promises though.
 
+### I want my VMs to stay up longer
+
+Remember that this is a volunteer effort... the Order can provide only so much.
+
+When possible we provided the pre-built container and/or the source code, so you can play on your laptop with decent isolation.
+
+Also: **none of the challenges require extensive bruteforcing** -- in fact, during live competitions there were proof-of-work requirements specifically to prevent this (and overloading servers on purpose).
+
+### What if I click "Spawn server" on all challenges?
+
+We hope you will be kind enough to consider the spirit and limitations of what we're doing.
+
+We want to make play as accessible as possible, if people start abusing it we may have to restrict this and we hope we don't have to.
+
 ## Archive code
 
 ### I love the auto VM spawning. Can I use it to host a CTF? Archive my own challenges?
@@ -51,3 +65,30 @@ Edges are a bit rough, but if you ran a top CTF and want to try archiving please
 It shouldn't be too hard, but admittedly this is not tested beyond our test and production deployments.
 
 Do feel free to open issues if you find bugs or have improvement ideas though.
+
+## Philosophical matters
+
+### What is the Order of the Overflow, and who do they think they are anyway?
+
+Great question -- we have a full [philosophy page](https://oooverflow.io/philosophy.html] on this topic :)
+
+### These were the finals of the CTF world, and there was no money to win?!?
+
+That's correct, there's no monetary prize. DEF CON provides eight black badges (more than any other contest) and that's quite the prize in our opinion -- but let’s face it, if you’re playing for the prize you're kinda looking at it from the wrong side.
+
+Like the Paul’s Street boys, we fight in a playground and we give it all… and we do it for the sake of the playground itself. Like the Paul Street lot, maybe one day this will become corporate ground and there will be catered lunches, paid flights, and millions of dollars to win. It wouldn't necessarily be a bad thing, we don't have much money and there are things that simply require it.
+
+In the meantime, enjoy that our epic fights are still mainly fought (and organized!) by volunteers.
+
+Fight for the common ground (our common ground), and find a community there.
+
+
+### Who says you’re really the finals of the CTF world?
+
+No one, really.
+
+Well, DEF CON sort of does -- in the sense that this is an official event, it's been running continuously since 1996, and awarded more black badges than any other contest. Arguably, the first CTF community also intersected a lot with the DEF CON crowd (at least in the US), and so they were among the first to run a serious live attack-defense contest.
+
+With that said, ultimately it's about what the CTF community feels. The DEF CON CTF is generally recognized as the “Olympics”, and organizer teams strive to realize that. This includes making extremely hard challenges, trying to fight team-size inflation, being as transparent as possible with the scoring and game structure.
+
+We recognize that there are extremely skilled hackers that just don't play CTFs or who play but (for example) only go to CCC. That's OK! With that said, we do try to reach out -- that's why many of our prequalifier events are based outside the US.
