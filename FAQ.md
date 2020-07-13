@@ -97,7 +97,7 @@ In the meantime, enjoy that our epic fights are still mainly fought (and organiz
 Fight for the common ground (our common ground), and find a community there.
 
 
-### Who says you’re really important in the CTF world?
+### Who certifies that you’re really important in the CTF world?
 
 No one, really.
 
