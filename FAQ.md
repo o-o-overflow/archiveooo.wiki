@@ -16,7 +16,9 @@ The DEF CON CTF is akin to the Olympics -- things are supposed to be hard. Don't
 
 ### No, really, this challenge is impossible to solve here
 
-We try to test, but's possible that something slips through and is not solvable on the current deployment. If you're confident that's the case, please [open an issue in this repo](https://github.com/o-o-overflow/archiveooo/issues) (or in the challenge's source repo) and we'll look into it.
+Our testing is not super-reliable, and it's possible that the new deployment doesn't work correctly. If you're confident that's the case, please [open an issue in this repo](https://github.com/o-o-overflow/archiveooo/issues) (or in the challenge's source repo) and we'll look into it.
+
+In the meantime, consider re-building and running locally. Most binaries can be run outside docker without issues: in fact, many challenges were designed to be solved offline and required interaction just to get the final flag.
 
 ### Everything is super easy!
 
