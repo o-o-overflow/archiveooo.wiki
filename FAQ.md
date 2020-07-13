@@ -76,9 +76,19 @@ Do feel free to open issues if you find bugs or have improvement ideas though.
 
 Great question -- we have a full [philosophy page](https://oooverflow.io/philosophy.html) on this topic :)
 
-### These were the finals of the CTF world, and there was no money to win?!?
+### Is source code available for all challenges?
 
-That's correct, there's no monetary prize. DEF CON provides eight black badges (more than any other contest) and that's quite the prize in our opinion -- but let’s face it, if you’re playing for the prize you're kinda looking at it from the wrong side.
+Source code is available for the majority of challenges, but not for all.
+
+One of the advantages of the archive is that we can provide playable portions even without the full source code.
+
+### Are you going to archive all OOO challenges?
+
+We'd love to, but realistically some challenges will not be playable online. This is generally true for custom deployments (think the iOS and Xbox challenges, but also web challenges that had special dedicated servers during the game).
+
+### You run one of the toughest finals of the CTF world, and there was no money to win?!?
+
+That's correct, there's no monetary prize. DEF CON provides eight black badges and leather jackets (more than any other contest) and that's quite the prize in our opinion -- but let’s face it, if you’re playing for the prize you're kinda looking at it from the wrong side.
 
 Like the Paul’s Street boys, we fight in a playground and we give it all… and we do it for the sake of the playground itself. Like the Paul Street lot, maybe one day this will become corporate ground and there will be catered lunches, paid flights, and millions of dollars to win. It wouldn't necessarily be a bad thing, we don't have much money and there are things that simply require it.
 
@@ -87,12 +97,12 @@ In the meantime, enjoy that our epic fights are still mainly fought (and organiz
 Fight for the common ground (our common ground), and find a community there.
 
 
-### Who says you’re really the finals of the CTF world?
+### Who says you’re really important in the CTF world?
 
 No one, really.
 
 Well, DEF CON sort of does -- in the sense that this is an official event, it's been running continuously since 1996, and awarded more black badges than any other contest. Arguably, the first CTF community also intersected a lot with the DEF CON crowd (at least in the US), and so they were among the first to run a serious live attack-defense contest.
 
-With that said, ultimately it's about what the CTF community feels. The DEF CON CTF is generally recognized as the “Olympics”, and organizer teams strive to realize that. This includes making extremely hard challenges, trying to fight team-size inflation, being as transparent as possible with the scoring and game structure.
+With that said, ultimately it's about what the CTF community feels. The DEF CON CTF is generally recognized as the “Olympics”, and organizer teams strive to realize that. This includes making very hard challenges, trying to fight team-size inflation, and being as transparent as possible with the scoring and game structure.
 
 We recognize that there are extremely skilled hackers that just don't play CTFs or who play but (for example) only go to CCC. That's OK! With that said, we do try to reach out -- that's why many of our prequalifier events are based outside the US.
