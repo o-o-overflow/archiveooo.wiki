@@ -66,7 +66,7 @@ Edges are a bit rough, but if you ran a top CTF and want to try archiving please
 
 ### Can I run this myself?
 
-It shouldn't be too hard, but admittedly this is not tested beyond our test and production deployments.
+It should be possible (it's simply a Django app + utilities, after all), but admittedly right now this is not tested beyond our test and production deployments.
 
 Do feel free to open issues if you find bugs or have improvement ideas though.
 
