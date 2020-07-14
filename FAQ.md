@@ -62,7 +62,7 @@ We want to make play as accessible as possible, if people start abusing it we ma
 
 The code is mostly geared towards archiving and long-term playing, but we'd love to expand to archiving more challenges!
 
-Edges are a bit rough, but if you ran a top CTF and want to try archiving please email us.
+Edges are a bit rough (right now we assume dockerization), but if you ran a top CTF and want to try archiving please email us.
 
 ### Can I run this myself?
 
@@ -106,3 +106,14 @@ Well, DEF CON sort of does -- in the sense that this is an official event, it's 
 With that said, ultimately it's about what the CTF community feels. The DEF CON CTF is generally recognized as the “Olympics”, and organizer teams strive to realize that. This includes making very hard challenges, trying to fight team-size inflation, and being as transparent as possible with the scoring and game structure.
 
 We recognize that there are extremely skilled hackers that just don't play CTFs or who play but (for example) only go to CCC. That's OK! With that said, we do try to reach out -- that's why many of our prequalifier events are based outside the US.
+
+
+### I'm sold, but these challenges are still too hard.
+
+Members of the Order also work on teaching challenges:
+* [pwn.college](https://pwn.college), from our ASU members
+* [MOBISEC challenges](https://mobisec.reyammer.io/challs), from Reyammer
+* [how2heap](https://github.com/shellphish/how2heap), with Shellphish
+* The list of playable [wargame sites](https://github.com/zardus/wargame-nexus) maintained by zardus
+
+A great introductory CTF game is [PicoCTF](https://picoctf.com/).
