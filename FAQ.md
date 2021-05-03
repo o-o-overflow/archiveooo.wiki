@@ -10,6 +10,8 @@ Look for the point value. Quals challenges with low point values were solved by 
 
 Challenges tagged `hinted` are also great to explore. Admittedly we don't have many right now, but suggesting some is a great way to contribute.
 
+Note that the `easy` tag is carried over from the competition difficulty (which is hard in general).
+
 ### Everything is impossible!
 
 The DEF CON CTF is akin to the Olympics -- things are supposed to be hard. Don't get discouraged though, we're gradually adding hints and links to write-ups, as well as making more challenges' server-side playable.
